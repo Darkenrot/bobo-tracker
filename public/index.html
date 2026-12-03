@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta name="description" content="Aktywności i codzienne podsumowanie bobasa">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>Bobo Spy</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Bobo Spy — strona główna"><span class="brand-mark">b</span><span>Bobo Spy</span></a>
+      <button class="date-chip" id="todayButton" type="button" aria-label="Wróć do dzisiejszego dnia">Dziś <span>⌄</span></button>
+    </header>
+    <main id="app" tabindex="-1">
+      <section class="loading-state"><div class="loader"></div><p>Ładujemy dzisiejszy dzień…</p></section>
+    </main>
+    <nav class="bottom-nav" aria-label="Nawigacja główna">
+      <button class="nav-button active" data-view="day" type="button"><span>◷</span><small>Dzień</small></button>
+      <button class="nav-button" data-view="history" type="button"><span>▤</span><small>Historia</small></button>
+      <button class="nav-button" data-view="freezer" type="button"><span>❄</span><small>Zapas</small></button>
+    </nav>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
